@@ -1,1 +1,1 @@
-# Portfolio-Handout-Logic-and-Automata
+# Portfolio-Logic-and-Automata
